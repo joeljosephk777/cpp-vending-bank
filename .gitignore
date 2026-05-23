@@ -1,0 +1,7 @@
+*.o
+*.out
+*.dSYM/
+*.zip
+.DS_Store
+build/
+vendingBank
